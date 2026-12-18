@@ -97,6 +97,12 @@ const nextConfig: NextConfig = {
           "https://drive.google.com/drive/folders/1V_FahYIcldsy-9SzhIAktQTLLMwnDC3p?usp=sharing",
         permanent: false,
       },
+      {
+        source: "/feedback",
+        destination:
+          "https://forms.gle/1jfZGTAi734wbdr49",
+        permanent: false,
+      },
     ];
   },
 };
